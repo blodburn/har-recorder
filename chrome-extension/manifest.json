@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "HAR Recorder",
+  "version": "0.2.0",
+  "description": "Record sanitized network metadata from the selected tab and its popup tabs; export local HAR.",
+  "minimum_chrome_version": "118",
+  "permissions": [
+    "debugger",
+    "activeTab",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "HAR Recorder",
+    "default_popup": "popup.html"
+  }
+}
